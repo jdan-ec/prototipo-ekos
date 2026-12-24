@@ -1163,15 +1163,15 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     ];
 
     const adminUsers = [
-      { id: 'u0', name: 'Pastor Andrés Morales', email: 'pastor@ekos.ec', phone: '099 274 3118', role: 'Pastor · Cobertura General', photo: 'https://lh3.googleusercontent.com/aida/ALJJyrB-OWBjDvtuKFr3xRSclkxUIz4ZbXw8L8AI63LlllmCBPNN1akPjXqrYOVFGZUomiC6hNrl7vZUZzdt1IOX-FDUHQSdTzMJyRV0XyecyASufQzdADDNXTwPE1bN_12g0N0GehAI1KoXpx-dY4MIVVA_ssa1A-b-MZo8di8CfszAB16ogaQjoLwnfZHNH4U_eQ53YbPKVqYhgWTa2XumXOV80c1LZzZ9JCseC2BM31BjB3B6tBex5RcPvqyQmQ', active: true },
-      { id: 'u8', name: 'Elena Cevallos', email: 'tesoreria@ekos.ec', phone: '099 340 8821', role: 'Tesorero · Finanzas', photo: 'https://lh3.googleusercontent.com/aida/ALJJyrAjbvstAP_pE8z5WdxIGBvCS09-ykBOV44fYcAdHscCsTOmlIVeSNEtA4KXnWtyisvhbb2E3wxc3AujhfVeZgKpCOMTQQHH-Sgk0IE7H0cM-ZTkYw-qGxj2gSaPhio67TtCvtSjxWlr0eomteRpXKWA95G-qBuDTu-0YdxcM426bFFEN3EJVrbxMYJ8wUB5_VlXtM0eRLYFvpqYORlXAb5BLzX2WAPWZSHMbjhrd1j173VEqvQ-', active: true },
-      { id: 'u1', name: 'Coordinación General', email: 'ekos.ec.info@gmail.com', phone: '099 274 3118', role: 'Administrador · General', photo: 'https://lh3.googleusercontent.com/aida/ALJJyrB-OWBjDvtuKFr3xRSclkxUIz4ZbXw8L8AI63LlllmCBPNN1akPjXqrYOVFGZUomiC6hNrl7vZUZzdt1IOX-FDUHQSdTzMJyRV0XyecyASufQzdADDNXTwPE1bN_12g0N0GehAI1KoXpx-dY4MIVVA_ssa1A-b-MZo8di8CfszAB16ogaQjoLwnfZHNH4U_eQ53YbPKVqYhgWTa2XumXOV80c1LZzZ9JCseC2BM31BjB3B6tBex5RcPvqyQmQ', active: true },
-      { id: 'u2', name: 'Sofía Mendoza Loor', email: 'sofia.mendoza@ekos.ec', phone: '099 412 8801', role: 'Maestro · Peques (0–6)', photo: 'https://lh3.googleusercontent.com/aida/ALJJyrDV3Dk1yAlE_vXEnBDuyMPYqY3cmLhuUiZ-C9_OxQrz9CQrjVFcGeo3TlDb1i-50agAFVwFAPUeQRReFurSHrvV6_D1Jk473iE33MLcyhl4SZc6JQbsTx03PWOflW4iNif_8ApmYIfcS5RVE_AuTeZdf6nc8GnRHrAUO5tytUhyDEyY1g1Rjvzn_FeHh-K8ysQLId0eWY7o4cab_s7Fltl2Rr7zepZfG0MpidtOLC7E5X9YqXpaWmOd', active: true },
-      { id: 'u3', name: 'Carlos Vega Intriago', email: 'carlos.vega@ekos.ec', phone: '098 731 2045', role: 'Maestro · Intermedios (7–11)', photo: 'https://lh3.googleusercontent.com/aida/ALJJyrBi4hB8Exnhj1VCJRIUFSSRK1sOQOtHJSioaBtjO5sgXQBF3-31kmn39oCyegkPVIvRpbsObtDUIIJczUYbK8rMvc22O2sLtlKpzIQtk_IBxFyzY4EgNjsbQh_NUpcXTMLglOUzSYMG0YceI4tA9qqE3SU-SXC8uj-oKmBeCp0ZYoHfybfKIFMJgcwXY_gkkEkwWYsPba5IUuhtC0rpyJ1eDc4OEV-5PF8CVSjh_bEgW9n8x8Pejpk9Vg', active: true },
-      { id: 'u4', name: 'Ana Morales Pino', email: 'ana.morales@ekos.ec', phone: '099 185 4490', role: 'Maestro · Adolescentes (12–17)', photo: 'https://lh3.googleusercontent.com/aida/ALJJyrAjbvstAP_pE8z5WdxIGBvCS09-ykBOV44fYcAdHscCsTOmlIVeSNEtA4KXnWtyisvhbb2E3wxc3AujhfVeZgKpCOMTQQHH-Sgk0IE7H0cM-ZTkYw-qGxj2gSaPhio67TtCvtSjxWlr0eomteRpXKWA95G-qBuDTu-0YdxcM426bFFEN3EJVrbxMYJ8wUB5_VlXtM0eRLYFvpqYORlXAb5BLzX2WAPWZSHMbjhrd1j173VEqvQ-', active: true },
-      { id: 'u5', name: 'Mateo Paredes Moreira', email: 'mateo.paredes@ekos.ec', phone: '099 510 3312', role: 'Líder · Ekos Juvenil', photo: 'https://lh3.googleusercontent.com/aida/ALJJyrBUWPWqGhI6AP9actr9yWyhqE-mWQrpw2IzbMZPkmlzgzl_guUGetd12fUsN1U-0rlbGKJVW3L9QS2BMz3Z8Gjhb378NZq41Td5MYbHqcW4TVIc8-7kWimrYSL19sA5CzRE-gcOjI-I-7pyRv3J_9UpT-2V763Toile1FMOP6eIPxktf1-M-DTdSHVqjlwVuQOUmW4rZP1guH71yPCceF3L3L8KNHWmg57ncRC8DwxjVhZmlDlNBg', active: true },
-      { id: 'u6', name: 'Lucía Benítez Saltos', email: 'lucia.benitez@ekos.ec', phone: '098 412 7789', role: 'Líder · Ekos Juvenil', photo: 'https://lh3.googleusercontent.com/aida/ALJJyrAwH07bguFySFkVda4hRY8DxFkzFqBhr2iU0Y6yIoG9T9MFRj9-VrhUWCMLPeBOLgQJDntXeIvhWbK2yV8ZLqSixApfsPFZT4S_s0VS4j45PFGidnjvMwtvLS7vgQUFEHepbZ2evWwfI7XNUOZPKbCW3WC9oqkjWQMYRY8m3pvZARpC4DBb0i0zSr4TKg_rrnVJId-exYUQd-0Wm3HbqCx-37dGLzfIEpM0VFJF7jsmK75A5ye-xA', active: true },
-      { id: 'u7', name: 'Daniela Torres Macías', email: 'daniela.torres@ekos.ec', phone: '099 670 1194', role: 'Líder · Ekos Juvenil', photo: 'https://lh3.googleusercontent.com/aida/ALJJyrD0ByBongl167H8M-nfUdoOZfYiVhFh1O_4CQ6EpT93A-ZApQ9-ERRK612jNlewDxNXVTn-HDfTl8y8GCPP-Xy3eu1OeMyLIJZyR-EMl9jV7pIzz3535PE5TN8v-_4Mc1GxPl8bbMVy8-rcHprW97DHFFPWGLyUIRzhqdSk1MzNRoJ7XtWJBiAM4Ah0ZNZ-HjFodku6o9uTv38XSlSgUHj6VdZiAEHDai80uPAyWyrDMnJx7xyoSjiXxA', active: true }
+      { id: 'u0', name: 'Pastor Andrés Morales', email: 'pastor@ekos.ec', phone: '099 274 3118', role: 'Pastor · Cobertura General', photo: '../inicio/images/image_5.png', active: true },
+      { id: 'u8', name: 'Elena Cevallos', email: 'tesoreria@ekos.ec', phone: '099 340 8821', role: 'Tesorero · Finanzas', photo: '../ekos-kids/images/image_4.png', active: true },
+      { id: 'u1', name: 'Coordinación General', email: 'ekos.ec.info@gmail.com', phone: '099 274 3118', role: 'Administrador · General', photo: '../inicio/images/image_5.png', active: true },
+      { id: 'u2', name: 'Sofía Mendoza Loor', email: 'sofia.mendoza@ekos.ec', phone: '099 412 8801', role: 'Maestro · Peques (0–6)', photo: '../ekos-kids/images/image_2.png', active: true },
+      { id: 'u3', name: 'Carlos Vega Intriago', email: 'carlos.vega@ekos.ec', phone: '098 731 2045', role: 'Maestro · Intermedios (7–11)', photo: '../ekos-kids/images/image_3.png', active: true },
+      { id: 'u4', name: 'Ana Morales Pino', email: 'ana.morales@ekos.ec', phone: '099 185 4490', role: 'Maestro · Adolescentes (12–17)', photo: '../ekos-kids/images/image_4.png', active: true },
+      { id: 'u5', name: 'Mateo Paredes Moreira', email: 'mateo.paredes@ekos.ec', phone: '099 510 3312', role: 'Líder · Ekos Juvenil', photo: '../ekos-juvenil/images/image_2.png', active: true },
+      { id: 'u6', name: 'Lucía Benítez Saltos', email: 'lucia.benitez@ekos.ec', phone: '098 412 7789', role: 'Líder · Ekos Juvenil', photo: '../ekos-juvenil/images/image_3.png', active: true },
+      { id: 'u7', name: 'Daniela Torres Macías', email: 'daniela.torres@ekos.ec', phone: '099 670 1194', role: 'Líder · Ekos Juvenil', photo: '../ekos-juvenil/images/image_4.png', active: true }
     ];
 
     const tabPanels = {
@@ -1347,7 +1347,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           : 'bg-light-surface-container-low text-light-on-surface-variant border-light-outline-variant';
         const statusText = u.active ? 'Activo' : 'Inactivo';
         const actionText = u.active ? 'Desactivar' : 'Activar';
-        const avatarSrc = u.photo || 'https://lh3.googleusercontent.com/aida/ALJJyrB-OWBjDvtuKFr3xRSclkxUIz4ZbXw8L8AI63LlllmCBPNN1akPjXqrYOVFGZUomiC6hNrl7vZUZzdt1IOX-FDUHQSdTzMJyRV0XyecyASufQzdADDNXTwPE1bN_12g0N0GehAI1KoXpx-dY4MIVVA_ssa1A-b-MZo8di8CfszAB16ogaQjoLwnfZHNH4U_eQ53YbPKVqYhgWTa2XumXOV80c1LZzZ9JCseC2BM31BjB3B6tBex5RcPvqyQmQ';
+        const avatarSrc = u.photo || '../inicio/images/image_5.png';
         row.innerHTML =
           '<div class="md:col-span-4 flex items-center gap-gutter-sm">' +
             '<img src="' + avatarSrc + '" alt="' + u.name + '" class="w-10 h-10 rounded-full object-cover border border-light-outline-variant shrink-0">' +
@@ -1395,7 +1395,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       const role = document.getElementById('usr-role').value;
       const photoFile = document.getElementById('usr-photo').files[0];
       if (!name || !email || !phone) return;
-      const photo = photoFile ? URL.createObjectURL(photoFile) : 'https://lh3.googleusercontent.com/aida/ALJJyrDV3Dk1yAlE_vXEnBDuyMPYqY3cmLhuUiZ-C9_OxQrz9CQrjVFcGeo3TlDb1i-50agAFVwFAPUeQRReFurSHrvV6_D1Jk473iE33MLcyhl4SZc6JQbsTx03PWOflW4iNif_8ApmYIfcS5RVE_AuTeZdf6nc8GnRHrAUO5tytUhyDEyY1g1Rjvzn_FeHh-K8ysQLId0eWY7o4cab_s7Fltl2Rr7zepZfG0MpidtOLC7E5X9YqXpaWmOd';
+      const photo = photoFile ? URL.createObjectURL(photoFile) : '../ekos-kids/images/image_2.png';
       adminUsers.unshift({ id: 'u' + Date.now(), name, email, phone, role, photo, active: true });
       usersPage = 1;
       e.target.reset();
@@ -1414,7 +1414,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       document.getElementById('edit-usr-email').value = user.email;
       document.getElementById('edit-usr-phone').value = user.phone || '';
       document.getElementById('edit-usr-role').value = user.role;
-      editUserPhotoPreview.src = user.photo || 'https://lh3.googleusercontent.com/aida/ALJJyrDV3Dk1yAlE_vXEnBDuyMPYqY3cmLhuUiZ-C9_OxQrz9CQrjVFcGeo3TlDb1i-50agAFVwFAPUeQRReFurSHrvV6_D1Jk473iE33MLcyhl4SZc6JQbsTx03PWOflW4iNif_8ApmYIfcS5RVE_AuTeZdf6nc8GnRHrAUO5tytUhyDEyY1g1Rjvzn_FeHh-K8ysQLId0eWY7o4cab_s7Fltl2Rr7zepZfG0MpidtOLC7E5X9YqXpaWmOd';
+      editUserPhotoPreview.src = user.photo || '../ekos-kids/images/image_2.png';
       editUserModal.hidden = false;
     }
 
@@ -1445,7 +1445,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       email: 'pastor@ekos.ec',
       phone: '099 274 3118',
       bio: 'Cobertura general y acompañamiento pastoral',
-      photo: 'https://lh3.googleusercontent.com/aida/ALJJyrB-OWBjDvtuKFr3xRSclkxUIz4ZbXw8L8AI63LlllmCBPNN1akPjXqrYOVFGZUomiC6hNrl7vZUZzdt1IOX-FDUHQSdTzMJyRV0XyecyASufQzdADDNXTwPE1bN_12g0N0GehAI1KoXpx-dY4MIVVA_ssa1A-b-MZo8di8CfszAB16ogaQjoLwnfZHNH4U_eQ53YbPKVqYhgWTa2XumXOV80c1LZzZ9JCseC2BM31BjB3B6tBex5RcPvqyQmQ'
+      photo: '../inicio/images/image_5.png'
     };
     const adminProfileModal = document.getElementById('admin-profile-modal');
     const adminProfilePhotoInput = document.getElementById('admin-profile-photo-input');

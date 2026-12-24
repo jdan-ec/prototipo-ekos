@@ -700,9 +700,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     ];
 
     const teachers = [
-      { id: 't1', name: 'Sofía Mendoza Loor', dob: '1997-04-11', age: 29, cedula: '1311948203', gender: 'Femenino', room: 'Peques', joinedDate: '2024-03-02', email: 'sofia.mendoza@ekos.ec', phone: '099 412 8801', photo: 'https://lh3.googleusercontent.com/aida/ALJJyrDV3Dk1yAlE_vXEnBDuyMPYqY3cmLhuUiZ-C9_OxQrz9CQrjVFcGeo3TlDb1i-50agAFVwFAPUeQRReFurSHrvV6_D1Jk473iE33MLcyhl4SZc6JQbsTx03PWOflW4iNif_8ApmYIfcS5RVE_AuTeZdf6nc8GnRHrAUO5tytUhyDEyY1g1Rjvzn_FeHh-K8ysQLId0eWY7o4cab_s7Fltl2Rr7zepZfG0MpidtOLC7E5X9YqXpaWmOd' },
-      { id: 't2', name: 'Carlos Vega Intriago', dob: '1995-10-18', age: 31, cedula: '1311029481', gender: 'Masculino', room: 'Intermedios', joinedDate: '2024-01-20', email: 'carlos.vega@ekos.ec', phone: '098 731 2045', photo: 'https://lh3.googleusercontent.com/aida/ALJJyrBi4hB8Exnhj1VCJRIUFSSRK1sOQOtHJSioaBtjO5sgXQBF3-31kmn39oCyegkPVIvRpbsObtDUIIJczUYbK8rMvc22O2sLtlKpzIQtk_IBxFyzY4EgNjsbQh_NUpcXTMLglOUzSYMG0YceI4tA9qqE3SU-SXC8uj-oKmBeCp0ZYoHfybfKIFMJgcwXY_gkkEkwWYsPba5IUuhtC0rpyJ1eDc4OEV-5PF8CVSjh_bEgW9n8x8Pejpk9Vg' },
-      { id: 't3', name: 'Ana Morales Pino', dob: '1998-08-05', age: 28, cedula: '1312394012', gender: 'Femenino', room: 'Adolescentes', joinedDate: '2025-02-15', email: 'ana.morales@ekos.ec', phone: '099 185 4490', photo: 'https://lh3.googleusercontent.com/aida/ALJJyrAjbvstAP_pE8z5WdxIGBvCS09-ykBOV44fYcAdHscCsTOmlIVeSNEtA4KXnWtyisvhbb2E3wxc3AujhfVeZgKpCOMTQQHH-Sgk0IE7H0cM-ZTkYw-qGxj2gSaPhio67TtCvtSjxWlr0eomteRpXKWA95G-qBuDTu-0YdxcM426bFFEN3EJVrbxMYJ8wUB5_VlXtM0eRLYFvpqYORlXAb5BLzX2WAPWZSHMbjhrd1j173VEqvQ-' }
+      { id: 't1', name: 'Sofía Mendoza Loor', dob: '1997-04-11', age: 29, cedula: '1311948203', gender: 'Femenino', room: 'Peques', joinedDate: '2024-03-02', email: 'sofia.mendoza@ekos.ec', phone: '099 412 8801', photo: '../ekos-kids/images/image_2.png' },
+      { id: 't2', name: 'Carlos Vega Intriago', dob: '1995-10-18', age: 31, cedula: '1311029481', gender: 'Masculino', room: 'Intermedios', joinedDate: '2024-01-20', email: 'carlos.vega@ekos.ec', phone: '098 731 2045', photo: '../ekos-kids/images/image_3.png' },
+      { id: 't3', name: 'Ana Morales Pino', dob: '1998-08-05', age: 28, cedula: '1312394012', gender: 'Femenino', room: 'Adolescentes', joinedDate: '2025-02-15', email: 'ana.morales@ekos.ec', phone: '099 185 4490', photo: '../ekos-kids/images/image_4.png' }
     ];
 
     const weekMeta = {
@@ -1200,11 +1200,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     });
 
     const userDirectory = {
-      'admin@ekos.ec': { name: 'Coordinación Ekos Kids', role: 'Admin', email: 'admin@ekos.ec', phone: '099 274 3118', photo: 'https://lh3.googleusercontent.com/aida/ALJJyrB-OWBjDvtuKFr3xRSclkxUIz4ZbXw8L8AI63LlllmCBPNN1akPjXqrYOVFGZUomiC6hNrl7vZUZzdt1IOX-FDUHQSdTzMJyRV0XyecyASufQzdADDNXTwPE1bN_12g0N0GehAI1KoXpx-dY4MIVVA_ssa1A-b-MZo8di8CfszAB16ogaQjoLwnfZHNH4U_eQ53YbPKVqYhgWTa2XumXOV80c1LZzZ9JCseC2BM31BjB3B6tBex5RcPvqyQmQ', note: 'Coordinación general de Ekos Kids' },
-      'admin': { name: 'Coordinación Ekos Kids', role: 'Admin', email: 'admin@ekos.ec', phone: '099 274 3118', photo: 'https://lh3.googleusercontent.com/aida/ALJJyrB-OWBjDvtuKFr3xRSclkxUIz4ZbXw8L8AI63LlllmCBPNN1akPjXqrYOVFGZUomiC6hNrl7vZUZzdt1IOX-FDUHQSdTzMJyRV0XyecyASufQzdADDNXTwPE1bN_12g0N0GehAI1KoXpx-dY4MIVVA_ssa1A-b-MZo8di8CfszAB16ogaQjoLwnfZHNH4U_eQ53YbPKVqYhgWTa2XumXOV80c1LZzZ9JCseC2BM31BjB3B6tBex5RcPvqyQmQ', note: 'Coordinación general de Ekos Kids' },
-      'sofia.mendoza@ekos.ec': { name: 'Sofía Mendoza Loor', role: 'Peques', email: 'sofia.mendoza@ekos.ec', phone: '099 412 8801', photo: 'https://lh3.googleusercontent.com/aida/ALJJyrDV3Dk1yAlE_vXEnBDuyMPYqY3cmLhuUiZ-C9_OxQrz9CQrjVFcGeo3TlDb1i-50agAFVwFAPUeQRReFurSHrvV6_D1Jk473iE33MLcyhl4SZc6JQbsTx03PWOflW4iNif_8ApmYIfcS5RVE_AuTeZdf6nc8GnRHrAUO5tytUhyDEyY1g1Rjvzn_FeHh-K8ysQLId0eWY7o4cab_s7Fltl2Rr7zepZfG0MpidtOLC7E5X9YqXpaWmOd', note: 'Maestra de Peques (0–6 años)' },
-      'carlos.vega@ekos.ec': { name: 'Carlos Vega Intriago', role: 'Intermedios', email: 'carlos.vega@ekos.ec', phone: '098 731 2045', photo: 'https://lh3.googleusercontent.com/aida/ALJJyrBi4hB8Exnhj1VCJRIUFSSRK1sOQOtHJSioaBtjO5sgXQBF3-31kmn39oCyegkPVIvRpbsObtDUIIJczUYbK8rMvc22O2sLtlKpzIQtk_IBxFyzY4EgNjsbQh_NUpcXTMLglOUzSYMG0YceI4tA9qqE3SU-SXC8uj-oKmBeCp0ZYoHfybfKIFMJgcwXY_gkkEkwWYsPba5IUuhtC0rpyJ1eDc4OEV-5PF8CVSjh_bEgW9n8x8Pejpk9Vg', note: 'Maestro de Intermedios (7–11 años)' },
-      'ana.morales@ekos.ec': { name: 'Ana Morales Pino', role: 'Adolescentes', email: 'ana.morales@ekos.ec', phone: '099 185 4490', photo: 'https://lh3.googleusercontent.com/aida/ALJJyrAjbvstAP_pE8z5WdxIGBvCS09-ykBOV44fYcAdHscCsTOmlIVeSNEtA4KXnWtyisvhbb2E3wxc3AujhfVeZgKpCOMTQQHH-Sgk0IE7H0cM-ZTkYw-qGxj2gSaPhio67TtCvtSjxWlr0eomteRpXKWA95G-qBuDTu-0YdxcM426bFFEN3EJVrbxMYJ8wUB5_VlXtM0eRLYFvpqYORlXAb5BLzX2WAPWZSHMbjhrd1j173VEqvQ-', note: 'Maestra de Adolescentes (12–17 años)' }
+      'ekos.ec.info@gmail.com': { name: 'Coordinación Ekos Kids', role: 'Admin', email: 'ekos.ec.info@gmail.com', phone: '099 274 3118', photo: '../inicio/images/image_5.png', note: 'Coordinación general de Ekos Kids' },
+      'admin@ekos.ec': { name: 'Coordinación Ekos Kids', role: 'Admin', email: 'admin@ekos.ec', phone: '099 274 3118', photo: '../inicio/images/image_5.png', note: 'Coordinación general de Ekos Kids' },
+      'admin': { name: 'Coordinación Ekos Kids', role: 'Admin', email: 'admin@ekos.ec', phone: '099 274 3118', photo: '../inicio/images/image_5.png', note: 'Coordinación general de Ekos Kids' },
+      'sofia.mendoza@ekos.ec': { name: 'Sofía Mendoza Loor', role: 'Peques', email: 'sofia.mendoza@ekos.ec', phone: '099 412 8801', photo: '../ekos-kids/images/image_2.png', note: 'Maestra de Peques (0–6 años)' },
+      'carlos.vega@ekos.ec': { name: 'Carlos Vega Intriago', role: 'Intermedios', email: 'carlos.vega@ekos.ec', phone: '098 731 2045', photo: '../ekos-kids/images/image_3.png', note: 'Maestro de Intermedios (7–11 años)' },
+      'ana.morales@ekos.ec': { name: 'Ana Morales Pino', role: 'Adolescentes', email: 'ana.morales@ekos.ec', phone: '099 185 4490', photo: '../ekos-kids/images/image_4.png', note: 'Maestra de Adolescentes (12–17 años)' }
     };
 
     let activeProfile = { ...userDirectory['admin@ekos.ec'] };
@@ -1213,10 +1214,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       const key = rawInput.trim().toLowerCase();
       if (userDirectory[key]) return userDirectory[key];
       const fallbackName = key.includes('@') ? key.split('@')[0].replace('.', ' ') : key;
-      if (key.includes('admin') || key.includes('coord')) return { name: fallbackName, role: 'Admin', email: rawInput, phone: '099 000 0000', photo: 'https://lh3.googleusercontent.com/aida/ALJJyrB-OWBjDvtuKFr3xRSclkxUIz4ZbXw8L8AI63LlllmCBPNN1akPjXqrYOVFGZUomiC6hNrl7vZUZzdt1IOX-FDUHQSdTzMJyRV0XyecyASufQzdADDNXTwPE1bN_12g0N0GehAI1KoXpx-dY4MIVVA_ssa1A-b-MZo8di8CfszAB16ogaQjoLwnfZHNH4U_eQ53YbPKVqYhgWTa2XumXOV80c1LZzZ9JCseC2BM31BjB3B6tBex5RcPvqyQmQ', note: '' };
-      if (key.includes('inter')) return { name: fallbackName, role: 'Intermedios', email: rawInput, phone: '099 000 0000', photo: 'https://lh3.googleusercontent.com/aida/ALJJyrBi4hB8Exnhj1VCJRIUFSSRK1sOQOtHJSioaBtjO5sgXQBF3-31kmn39oCyegkPVIvRpbsObtDUIIJczUYbK8rMvc22O2sLtlKpzIQtk_IBxFyzY4EgNjsbQh_NUpcXTMLglOUzSYMG0YceI4tA9qqE3SU-SXC8uj-oKmBeCp0ZYoHfybfKIFMJgcwXY_gkkEkwWYsPba5IUuhtC0rpyJ1eDc4OEV-5PF8CVSjh_bEgW9n8x8Pejpk9Vg', note: '' };
-      if (key.includes('adol')) return { name: fallbackName, role: 'Adolescentes', email: rawInput, phone: '099 000 0000', photo: 'https://lh3.googleusercontent.com/aida/ALJJyrAjbvstAP_pE8z5WdxIGBvCS09-ykBOV44fYcAdHscCsTOmlIVeSNEtA4KXnWtyisvhbb2E3wxc3AujhfVeZgKpCOMTQQHH-Sgk0IE7H0cM-ZTkYw-qGxj2gSaPhio67TtCvtSjxWlr0eomteRpXKWA95G-qBuDTu-0YdxcM426bFFEN3EJVrbxMYJ8wUB5_VlXtM0eRLYFvpqYORlXAb5BLzX2WAPWZSHMbjhrd1j173VEqvQ-', note: '' };
-      return { name: fallbackName, role: 'Peques', email: rawInput, phone: '099 000 0000', photo: 'https://lh3.googleusercontent.com/aida/ALJJyrDV3Dk1yAlE_vXEnBDuyMPYqY3cmLhuUiZ-C9_OxQrz9CQrjVFcGeo3TlDb1i-50agAFVwFAPUeQRReFurSHrvV6_D1Jk473iE33MLcyhl4SZc6JQbsTx03PWOflW4iNif_8ApmYIfcS5RVE_AuTeZdf6nc8GnRHrAUO5tytUhyDEyY1g1Rjvzn_FeHh-K8ysQLId0eWY7o4cab_s7Fltl2Rr7zepZfG0MpidtOLC7E5X9YqXpaWmOd', note: '' };
+      if (key.includes('admin') || key.includes('coord')) return { name: fallbackName, role: 'Admin', email: rawInput, phone: '099 000 0000', photo: '../inicio/images/image_5.png', note: '' };
+      if (key.includes('inter')) return { name: fallbackName, role: 'Intermedios', email: rawInput, phone: '099 000 0000', photo: '../ekos-kids/images/image_3.png', note: '' };
+      if (key.includes('adol')) return { name: fallbackName, role: 'Adolescentes', email: rawInput, phone: '099 000 0000', photo: '../ekos-kids/images/image_4.png', note: '' };
+      return { name: fallbackName, role: 'Peques', email: rawInput, phone: '099 000 0000', photo: '../ekos-kids/images/image_2.png', note: '' };
     }
 
     document.getElementById('inline-login-form').addEventListener('submit', (e) => {
@@ -1264,7 +1265,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       const photoFile = document.getElementById('tc-photo').files[0];
       if (!name || !cedula || !email || !phone) return;
 
-      const photoUrl = photoFile ? URL.createObjectURL(photoFile) : 'https://lh3.googleusercontent.com/aida/ALJJyrDV3Dk1yAlE_vXEnBDuyMPYqY3cmLhuUiZ-C9_OxQrz9CQrjVFcGeo3TlDb1i-50agAFVwFAPUeQRReFurSHrvV6_D1Jk473iE33MLcyhl4SZc6JQbsTx03PWOflW4iNif_8ApmYIfcS5RVE_AuTeZdf6nc8GnRHrAUO5tytUhyDEyY1g1Rjvzn_FeHh-K8ysQLId0eWY7o4cab_s7Fltl2Rr7zepZfG0MpidtOLC7E5X9YqXpaWmOd';
+      const photoUrl = photoFile ? URL.createObjectURL(photoFile) : '../ekos-kids/images/image_2.png';
       const newId = 't' + (teachers.length + 1);
       teachers.unshift({
         id: newId,
@@ -1302,7 +1303,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       document.getElementById('profile-email-input').value = activeProfile.email || '';
       document.getElementById('profile-phone-input').value = activeProfile.phone || '';
       document.getElementById('profile-note-input').value = activeProfile.note || '';
-      profilePhotoPreview.src = activeProfile.photo || 'https://lh3.googleusercontent.com/aida/ALJJyrDV3Dk1yAlE_vXEnBDuyMPYqY3cmLhuUiZ-C9_OxQrz9CQrjVFcGeo3TlDb1i-50agAFVwFAPUeQRReFurSHrvV6_D1Jk473iE33MLcyhl4SZc6JQbsTx03PWOflW4iNif_8ApmYIfcS5RVE_AuTeZdf6nc8GnRHrAUO5tytUhyDEyY1g1Rjvzn_FeHh-K8ysQLId0eWY7o4cab_s7Fltl2Rr7zepZfG0MpidtOLC7E5X9YqXpaWmOd';
+      profilePhotoPreview.src = activeProfile.photo || '../ekos-kids/images/image_2.png';
       profileSaveStatus.hidden = true;
       profileModal.hidden = false;
     });
